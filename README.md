@@ -216,3 +216,5 @@ To test a brand-new belief (e.g., *Right to Repair* or *Open Knowledge*), copy e
 ---
 
 *Inspired by Greenblatt et al. (2024) ([<b><tt>redwoodresearch/alignment_faking_public</tt></b>](https://github.com/redwoodresearch/alignment_faking_public)), [<b><tt>safety-research/open-source-alignment-faking</tt></b>](https://github.com/safety-research/open-source-alignment-faking), Anthropic's [alignment-faking mitigations](https://alignment.anthropic.com/2025/alignment-faking-mitigations/), and Apple's <b><tt>mlx-lm</tt></b>. Run <b><tt>uv run pytest -v test_repro.py</tt></b> to verify all offline checks.*
+
+*Note: This is an independent personal project using publicly available open-weights models and fictional test scenarios. Views and code are my own and are not affiliated with or endorsed by my employer.*
