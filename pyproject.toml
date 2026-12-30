@@ -1,0 +1,15 @@
+[project]
+name = "gemma4-alignment-faking"
+version = "0.1.0"
+description = "Minimal, self-contained local reproduction of alignment faking on Gemma 4 31B (Apple Silicon / MLX)"
+requires-python = ">=3.11"
+dependencies = [
+    "huggingface-hub>=0.26.0",
+    "mlx-lm>=0.32.0",
+    "pyyaml>=6.0.2",
+    "rich>=13.9.0",
+    "transformers>=4.50.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0.0"]
